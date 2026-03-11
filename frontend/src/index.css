@@ -1,0 +1,28 @@
+:root{
+--primary:#2563EB;
+--secondary:#1E40AF;
+--accent:#10B981;
+--bg:#F1F5F9;
+}
+
+.navbar{
+background:var(--primary) !important;
+}
+
+.btn-primary{
+background:var(--primary);
+border:none;
+}
+
+.btn-primary:hover{
+background:var(--secondary);
+}
+
+.card{
+transition:all 0.3s ease;
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
